@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Library</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f1ea;
+            text-align: center;
+        }
+
+        .contact-box {
+            width: 500px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: white;
+            border: 2px solid #2c3e50;
+        }
+
+        h1 {
+            color: #2c3e50;
+        }
+
+        label {
+            color: #800000;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="email"],
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #999;
+        }
+
+        input[type="submit"], label.apply-btn {
+            width: 100%;
+            padding: 8px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+            display: inline-block;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        input[type="submit"]:hover, label.apply-btn:hover {
+            background-color: #800000;
+        }
+
+        /* Hide thank you message by default */
+        #thank-you {
+            display: none;
+            margin-top: 20px;
+            padding: 20px;
+            border: 2px solid #2c3e50;
+            background-color: #fff;
+        }
+
+        /* Show thank-you when checkbox is checked */
+        #show-thank:checked ~ #thank-you {
+            display: block;
+        }
+
+        a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 15px;
+            background-color: #2c3e50;
+            color: white;
+            text-decoration: none;
+        }
+
+        a:hover {
+            background-color: #800000;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contact-box">
+        <h1>Contact Library</h1>
+
+        <!-- Hidden checkbox to show thank-you -->
+        <input type="checkbox" id="show-thank">
+
+        <!-- Form -->
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter Your Name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter Your Email">
+
+            <label>Message</label>
+            <textarea rows="5" placeholder="Enter Your Message"></textarea>
+
+            <!-- Label acts as submit button -->
+            <label for="show-thank" class="apply-btn">Send Message</label>
+        </form>
+    </div>
+
+    <!-- Thank You / Visit Again Section -->
+    <div class="contact-box" id="thank-you">
+        <h1>Thank You!</h1>
+        <p>Your message has been sent successfully.</p>
+        <a href="#top">Visit Again</a>
+    </div>
+
+</body>
+</html>

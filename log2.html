@@ -1,0 +1,93 @@
+<html>
+<head>
+    <title>library management</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-image: url("https://cdn.pixabay.com/photo/2016/09/17/17/41/library-1670479_1280.jpg");
+            background-size: cover;
+            background-position: center;
+        }
+        .container {
+            width: 350px;
+            margin: 80px auto;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 2px solid #2c3e50;
+        }
+
+        h2 {
+            text-align: center;
+            color: #2c3e50;
+        }
+
+        label {
+            color: #800000;
+            font-weight: bold;
+        }
+
+        input[type="text"],
+        input[type="password"],
+        input[type="email"] {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0 15px 0;
+            border: 1px solid #999;
+        }
+
+        input[type="submit"] {
+            width: 100%;
+            padding: 8px;
+            background-color: #2c3e50;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        input[type="submit"]:hover {
+            background-color: #800000;
+        }
+
+        hr {
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Library Login</h2>
+        <form>
+            <label>Username</label>
+            <input type="text" placeholder="Enter Username">
+
+            <label>Password</label>
+            <input type="password" placeholder="Enter Password">
+
+            <input type="submit" value="Login">
+        </form>
+
+        <hr>
+
+        <h2>Sign Up</h2>
+        <form>
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter Full Name">
+
+            <label>Email</label>
+            <input type="email" placeholder="Enter Email">
+
+            <label>Username</label>
+            <input type="text" placeholder="Create Username">
+
+            <label>Password</label>
+            <input type="password" placeholder="Create Password">
+
+            <input type="submit" value="Sign Up">
+        </form>
+    </div>
+
+</body>
+</html>
